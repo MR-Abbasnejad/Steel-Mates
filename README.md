@@ -11,6 +11,12 @@ A local 2-player 3D tank battle game built with Unity. Face off against a friend
 ## 🛠️ Built With
 - **Engine:** Unity
 - **Language:** C#
+## 📦 Releases
+
+## [v0.1.0](../../releases/tag/v0.1.0)
+Initial release of **Steel Mates** — an early prototype of a local 2-player 3D tank battle game built with Unity.
+You can Download and Enjoy
+![alt text](image.png)
 
 ## 🚀 Getting Started
 
